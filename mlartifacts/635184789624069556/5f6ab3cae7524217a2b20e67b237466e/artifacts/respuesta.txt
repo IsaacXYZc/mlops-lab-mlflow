@@ -1,0 +1,30 @@
+Prompt:Que es AI
+Answer:AI son las siglas de **Inteligencia Artificial**. En términos generales, la Inteligencia Artificial se refiere a la capacidad de una máquina o un sistema informático para imitar funciones cognitivas humanas, como:
+
+*   **Aprender:** Adquirir información y reglas para mejorar su rendimiento.
+*   **Razonar:** Usar lógica y datos para resolver problemas y tomar decisiones.
+*   **Percibir:** Interpretar información sensorial (visual, auditiva, etc.) para comprender el entorno.
+*   **Resolver problemas:** Encontrar soluciones a desafíos complejos.
+*   **Entender el lenguaje natural:** Comprender y generar texto en lenguaje humano.
+
+En esencia, la AI busca crear máquinas que puedan pensar y actuar de forma inteligente, sin necesidad de ser programadas explícitamente para cada tarea.
+
+**Es importante destacar que la AI no es una cosa singular, sino un campo amplio que abarca diversas técnicas y enfoques, incluyendo:**
+
+*   **Aprendizaje automático (Machine Learning):** Los algoritmos aprenden patrones a partir de datos sin ser programados explícitamente.
+*   **Redes neuronales:** Modelos computacionales inspirados en la estructura del cerebro humano.
+*   **Procesamiento del lenguaje natural (NLP):** Permite a las máquinas comprender y generar lenguaje humano.
+*   **Visión artificial:** Permite a las máquinas "ver" e interpretar imágenes.
+*   **Robótica:** Diseño y construcción de robots que pueden realizar tareas complejas.
+
+**La AI se utiliza en una amplia variedad de aplicaciones, como:**
+
+*   **Asistentes virtuales:** (Siri, Alexa, Google Assistant)
+*   **Recomendaciones personalizadas:** (Netflix, Spotify)
+*   **Detección de fraude:** (Bancos, tarjetas de crédito)
+*   **Conducción autónoma:** (Coches, camiones)
+*   **Diagnóstico médico:** (Detección de enfermedades)
+*   **Chatbots:** (Atención al cliente)
+*   **Traducción automática:** (Google Translate)
+
+En resumen, la Inteligencia Artificial es un campo en constante evolución que busca crear máquinas capaces de realizar tareas que normalmente requieren inteligencia humana, con el objetivo de automatizar procesos, resolver problemas complejos y mejorar nuestras vidas de diversas maneras.

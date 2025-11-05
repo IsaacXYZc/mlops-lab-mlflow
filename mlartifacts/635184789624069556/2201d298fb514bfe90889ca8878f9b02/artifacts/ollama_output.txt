@@ -1,0 +1,3 @@
+Prompt: Explica qué es MLflow en una frase.
+\Answer: MLflow es una plataforma de código abierto que ayuda a los científicos de datos a gestionar el ciclo de vida completo de sus modelos de aprendizaje automático, desde el entrenamiento hasta la implementación y el despliegue.
+
